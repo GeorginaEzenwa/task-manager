@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Task Manager</title>
+    
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Task Manager</h1>
+
+      <!-- Theme Picker -->
+      <div class="theme">
+        <span>Theme Color:</span>
+        <div class="color-picker">
+          <div class="color active" data-color="#7acb6e"><span></span></div>
+          <div class="color" data-color="#ff9f43"><span></span></div>
+          <div class="color" data-color="#54a0ff"><span></span></div>
+          <div class="color" data-color="#f368e0"><span></span></div>
+          <div class="color" data-color="#1dd1a1"><span></span></div>
+        </div>
+      </div>
+
+      <!-- Inputs -->
+      <div class="grid">
+        <div>
+          <label>Task Name</label>
+          <input id="taskName" type="text" placeholder="Enter task name" />
+        </div>
+        <div>
+          <label>Deadline</label>
+          <input id="deadline" type="date" />
+        </div>
+        <div>
+          <label>Start Time</label>
+          <input id="startTime" type="time" />
+        </div>
+        <div>
+          <label>End Time</label>
+          <input id="endTime" type="time" />
+        </div>
+      </div>
+
+      <!-- Priority -->
+      <fieldset>
+        <legend>Priority</legend>
+        <label><input type="radio" name="priority" value="High" /> High</label>
+        <label><input type="radio" name="priority" value="Medium" /> Medium</label>
+        <label><input type="radio" name="priority" value="Low" /> Low</label>
+      </fieldset>
+
+      <!-- Add -->
+      <button class="add-btn" onclick="addTask()">Add Task</button>
+
+      <!-- Filters -->
+      <div class="filters">
+        <button onclick="filterTasks('all')">All Tasks</button>
+        <button onclick="filterTasks('completed')">Completed</button>
+        <button onclick="filterTasks('pending')">Pending</button>
+      </div>
+
+      <!-- Search -->
+      <input
+        class="search"
+        type="text"
+        placeholder="Search tasks..."
+        onkeyup="searchTask()"
+      />
+
+      <!-- Task list -->
+      <ul id="taskList">
+        <li class="empty">No tasks to show.</li>
+      </ul>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

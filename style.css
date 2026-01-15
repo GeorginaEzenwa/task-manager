@@ -1,0 +1,178 @@
+:root {
+  --main-color: #7acb6e;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+  padding: 20px;
+}
+
+.container {
+  max-width: 480px;
+  background: #fff;
+  margin: auto;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: var(--main-color);
+  margin-bottom: 25px;
+}
+
+/* Theme picker */
+.theme {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.color-picker {
+  display: flex;
+  gap: 10px;
+}
+
+.color {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 3px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.color span {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: block;
+}
+
+.color.active {
+  border-color: #333;
+  transform: scale(1.1);
+}
+
+.color:hover {
+  transform: scale(1.1);
+}
+
+/* Inputs */
+label {
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 9px;
+  border: 1px solid #ccc;
+  background: #f1f1f1;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+/* Priority */
+fieldset {
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 25px;
+}
+
+/* Buttons */
+.add-btn,
+.filters button {
+  background: var(--main-color);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  margin-bottom: 25px;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background: #5da95d;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.filters button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 10px;
+  transition: background 0.2s;
+}
+
+.filters button:hover {
+  background: #5da95d;
+}
+
+/* Search */
+.search {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 9px;
+  border: 1px solid #ccc;
+  background: #f1f1f1;
+}
+
+/* Tasks */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f1f1f1;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li:hover {
+  background: #e0e0e0;
+}
+
+.empty {
+  color: #444;
+}
